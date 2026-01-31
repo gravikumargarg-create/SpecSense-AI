@@ -1,0 +1,9 @@
+id,name,category,description,price,weight_kg,battery_hrs,ram_gb,cpu,display_inches
+p1,Compact Travel Laptop,Electronics,"Lightweight laptop for travel and coding. Good battery life.",28000,1.1,8,8,Intel i3,13.3
+p2,Budget Coding Laptop,Electronics,"Affordable laptop for students and coding. Decent battery.",25000,1.5,6,8,AMD Ryzen 3,14
+p3,Premium Ultrabook,Electronics,"Thin and light, excellent for travel and long battery.",55000,0.9,12,16,Intel i5,13.3
+p4,Office Workhorse,Electronics,"Reliable for office work and light coding.",32000,1.8,5,8,Intel i3,15.6
+p5,Mid-Range Developer Laptop,Electronics,"Good balance of performance and portability for coding.",42000,1.4,7,16,AMD Ryzen 5,14
+p6,Entry-Level Laptop,Electronics,"Basic laptop for browsing and light use. Under 30k.",22000,1.6,4,4,Intel Celeron,15.6
+p7,Travel-Friendly Tablet,Electronics,"2-in-1 tablet, great for travel and media.",35000,0.6,10,,,11
+p8,Gaming Laptop,Electronics,"High performance for gaming and heavy coding.",75000,2.2,4,16,Intel i7,15.6
